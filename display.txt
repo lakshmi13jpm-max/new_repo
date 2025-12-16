@@ -1,1 +1,1 @@
-this file displays content
+this file displays file
